@@ -2,7 +2,7 @@ Welcome to the Caciq Digital Repository wiki!
 
 Índice
 
-Glossário
-Sobre Nós
-Resumo
+[[Glossário|Glossário]]
+[[Sobre Nós|Sobre Nós]]
+
 
